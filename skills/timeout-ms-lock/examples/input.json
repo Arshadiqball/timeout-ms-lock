@@ -1,0 +1,5 @@
+{
+  "spec": "spec client timeout 800",
+  "anchor": "client timeout",
+  "draft": "Set the client timeout to 800."
+}
